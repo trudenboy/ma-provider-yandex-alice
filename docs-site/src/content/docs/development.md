@@ -81,7 +81,8 @@ test: add test for Z
 
 1. Изменения попадают в `dev` через PR; `VERSION` и запись в `CHANGELOG.md` обновляет мейнтейнер.
 2. Пайплайн релиза создаёт тег и публикует GitHub Release.
-3. Общие workflow синхронизируют релиз в сервер и форк и готовят отправку upstream.
+3. Community catalog проверяет новый релиз и в течение часа предлагает обновление на каналах, где он доступен. Текст GitHub Release используется в Marketplace как «What's new».
+
 
 ## Shared Workspace (мульти-провайдер)
 
