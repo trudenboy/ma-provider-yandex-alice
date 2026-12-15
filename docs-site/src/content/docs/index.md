@@ -30,6 +30,19 @@ Music Assistant поддерживает [Yandex Alice](https://dialogs.yandex.r
 
 
 
+## Установка
+
+
+Провайдер распространяется через [Music Assistant Community Catalog](https://github.com/music-assistant/community-catalog) и доступен в Music Assistant 2.11+ (включая beta и nightly).
+
+1. Войдите в Music Assistant под учётной записью администратора и откройте **Настройки → Marketplace**.
+2. Включите community catalog: нажмите **Enable** на карточке внизу вкладки **Discover** или **Enable the community catalog** в меню ⋮ и подтвердите предупреждение.
+3. Найдите **Yandex Alice** с меткой **Community** на вкладке **Plugins** и нажмите **Add** (также доступно через **Настройки → Плагины → Добавить**).
+4. Подтвердите установку и следуйте инструкциям по настройке.
+
+> Если провайдер уже был настроен во встроенной версии Music Assistant, после обновления он автоматически установится из community catalog с сохранением настроек — даже если сам каталог выключен.
+
+
 
 
 
