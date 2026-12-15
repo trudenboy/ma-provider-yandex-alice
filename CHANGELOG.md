@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.10.0] - 2026-12-15
+
+### Changed
+
+- Adapted `yandex_alice` to Music Assistant 2.11 (`resolve_ai_engine_setting`, `player.name`).
+- Switched `ya-passport-auth` to `2.2.1` without the `[ma]` extra.
+- Enabled Community Catalog validation (`catalog.yml`), retired server-sync workflows, and removed the orphaned `ma-server` gitlink.
+
 ## [1.9.1] - 2026-10-27
 
 ### Fixed
