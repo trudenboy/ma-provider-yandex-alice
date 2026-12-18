@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Yandex sign-in and token refresh now accept regional Yandex domains such as `yandex.uz`, `yandex.kz` and `yandex.by` (updated `ya-passport-auth` to 2.3.0).
+
 ## [1.10.0] - 2026-12-15
 
 ### Changed
